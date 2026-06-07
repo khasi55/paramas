@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { X } from 'lucide-react';
-import qrCode from '../assets/qr-code.png';
+
 
 interface ModalProps {
     isOpen: boolean;
@@ -152,19 +152,7 @@ const Modal: React.FC<ModalProps> = ({ isOpen, onClose, plan, amount }) => {
                     </>
                 )}
 
-                <div style={{ borderTop: '1px solid var(--border)', paddingTop: '20px', textAlign: 'center' }}>
-                    <h3 style={{ color: 'var(--white)', marginBottom: '15px', fontSize: '1.1rem' }}>Or Scan to Pay Instantly</h3>
-                    <div style={{ background: 'white', padding: '10px', borderRadius: '8px', display: 'inline-block' }}>
-                        <img
-                            src={qrCode}
-                            alt="Scan & Pay"
-                            style={{ display: 'block', maxWidth: '100%', height: 'auto', maxHeight: '300px' }}
-                        />
-                    </div>
-                    <p style={{ color: 'var(--text-muted)', fontSize: '0.9rem', marginTop: '10px' }}>
-                        Scan using any UPI app
-                    </p>
-                </div>
+
             </div>
         </div>
     );

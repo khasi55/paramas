@@ -32,15 +32,20 @@ const Contact = () => {
 
                             <div style={{ marginBottom: '20px' }}>
                                 <h4 style={{ color: 'var(--primary)', marginBottom: '5px' }}>Email</h4>
-                                <p style={{ color: 'var(--text-muted)' }}>info@jasprosolutions.com</p>
+                                <p style={{ color: 'var(--text-muted)' }}>info@parmassolutions.com</p>
                             </div>
                             <div style={{ marginBottom: '20px' }}>
                                 <h4 style={{ color: 'var(--primary)', marginBottom: '5px' }}>Phone</h4>
-                                <p style={{ color: 'var(--text-muted)' }}>+91 98765 43210</p>
+                                <p style={{ color: 'var(--text-muted)' }}>+91 98963 13740</p>
                             </div>
                             <div style={{ marginBottom: '20px' }}>
                                 <h4 style={{ color: 'var(--primary)', marginBottom: '5px' }}>Address</h4>
-                                <p style={{ color: 'var(--text-muted)' }}>123 Business Park, Tech City<br />Bangalore, Karnataka, India</p>
+                                <p style={{ color: 'var(--text-muted)' }}>
+                                    Building No./Flat No.: 379<br />
+                                    Chaudhary Colony, gali number 0-c<br />
+                                    Azad Nagar, Yamunanagar<br />
+                                    Haryana - 135001
+                                </p>
                             </div>
                         </div>
 

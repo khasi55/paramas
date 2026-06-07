@@ -8,7 +8,7 @@ const About = () => {
         <div className="pt-20">
             <header className="section-padding text-center">
                 <div className="container-custom">
-                    <h1 style={{ fontSize: '3.5rem', marginBottom: '20px' }}>About <span className="gradient-text">Jaspro Solutions</span></h1>
+                    <h1 style={{ fontSize: '3.5rem', marginBottom: '20px' }}>About <span className="gradient-text">PARMAS SOLUTIONS</span></h1>
                     <p style={{ fontSize: '1.25rem', color: 'var(--text-muted)' }}>We are a team of data scientists, creatives, and strategists dedicated to scaling businesses.</p>
                 </div>
             </header>
@@ -34,7 +34,7 @@ const About = () => {
                         <h2 style={{ fontSize: '2.5rem' }}>Our Story</h2>
                     </div>
                     <div style={{ maxWidth: '800px', margin: '0 auto', color: 'var(--text-muted)', textAlign: 'center' }}>
-                        <p style={{ marginBottom: '20px' }}>Founded in 2020, Jaspro Solutions started with a simple observation: most agencies focus on vanity metrics like clicks and impressions, ignoring the only thing that matters—revenue.</p>
+                        <p style={{ marginBottom: '20px' }}>Founded in 2020, PARMAS SOLUTIONS started with a simple observation: most agencies focus on vanity metrics like clicks and impressions, ignoring the only thing that matters—revenue.</p>
                         <p>We built AdVantage, our proprietary methodology, to bridge the gap between ad spend and bottom-line results. Today, we manage over ₹100Cr in annual ad spend for clients across the globe.</p>
                     </div>
                 </div>

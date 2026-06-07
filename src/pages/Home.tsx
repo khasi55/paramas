@@ -63,26 +63,32 @@ const Home = () => {
             <section className="section-padding">
                 <div className="container-custom">
                     <div style={{ textAlign: 'center', marginBottom: '60px' }}>
-                        <h2 style={{ fontSize: '2.5rem', marginBottom: '15px' }}>Why Choose Jaspro?</h2>
+                        <h2 style={{ fontSize: '2.5rem', marginBottom: '15px' }}>Why Choose PARMAS?</h2>
                         <p style={{ color: 'var(--text-muted)', fontSize: '1.1rem' }}>We combine data, creativity, and technology to deliver unmatched results.</p>
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '30px' }}>
                         {[
-                            { icon: '📊', title: 'Data-Driven Audits', desc: 'Deep dive analysis into your current ad performance to identify leaks.' },
-                            { icon: '🎯', title: 'Precision Targeting', desc: 'Reach the right audience at the right time with advanced segmentation.' },
-                            { icon: '⚡', title: 'High-Speed Execution', desc: 'Rapid campaign launches and real-time optimizations.' },
-                            { icon: '🛡️', title: 'Brand Safety', desc: 'Ensure your ads appear in safe, relevant environments.' },
-                            { icon: '💡', title: 'Creative Strategy', desc: 'Compelling visuals and copy that convert browsers into buyers.' },
-                            { icon: '📈', title: 'Scalable Growth', desc: 'Systems designed to handle increased spend while maintaining ROI.' },
+                            { prefix: '01', title: 'Data-Driven Audits', desc: 'Deep dive analysis into your current ad performance to identify leaks.' },
+                            { prefix: '02', title: 'Precision Targeting', desc: 'Reach the right audience at the right time with advanced segmentation.' },
+                            { prefix: '03', title: 'High-Speed Execution', desc: 'Rapid campaign launches and real-time optimizations.' },
+                            { prefix: '04', title: 'Brand Safety', desc: 'Ensure your ads appear in safe, relevant environments.' },
+                            { prefix: '05', title: 'Creative Strategy', desc: 'Compelling visuals and copy that convert browsers into buyers.' },
+                            { prefix: '06', title: 'Scalable Growth', desc: 'Systems designed to handle increased spend while maintaining ROI.' },
                         ].map((feature, idx) => (
                             <div key={idx} style={{
                                 background: 'var(--bg-card)',
                                 padding: '30px',
                                 borderRadius: '12px',
                                 border: '1px solid var(--border)',
-                                transition: 'all 0.3s ease'
+                                transition: 'all 0.3s ease',
+                                position: 'relative',
+                                overflow: 'hidden'
                             }} className="hover:translate-y-[-5px]">
-                                <div style={{ fontSize: '2.5rem', marginBottom: '20px' }}>{feature.icon}</div>
+                                <div style={{ 
+                                    position: 'absolute', top: 0, left: 0, height: '4px', width: '50px', 
+                                    background: 'var(--gradient-main)', borderRadius: '0 0 4px 0'
+                                }}></div>
+                                <div style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--primary)', marginBottom: '15px' }}>{feature.prefix}</div>
                                 <h3 style={{ marginBottom: '10px', fontSize: '1.25rem' }}>{feature.title}</h3>
                                 <p style={{ color: 'var(--text-muted)' }}>{feature.desc}</p>
                             </div>

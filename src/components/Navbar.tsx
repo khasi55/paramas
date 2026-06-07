@@ -53,7 +53,7 @@ const Navbar = () => {
                         color: 'transparent',
                         textDecoration: 'none'
                     }}>
-                        Jaspro Solutions
+                        PARMAS SOLUTIONS
                     </Link>
 
                     {/* Desktop Menu */}
